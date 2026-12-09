@@ -16,6 +16,7 @@ export const GUIDED: GuidedProvider[] = [
   // hosting
   { id: 'aws-amplify', title: 'AWS Amplify', axes: ['hosting'] },
   { id: 'cloudflare-workers', title: 'Cloudflare Workers / Pages', axes: ['hosting'] },
+  { id: 'floo', title: 'Floo', axes: ['hosting', 'db'] },
   { id: 'fly', title: 'Fly.io', axes: ['hosting'] },
   { id: 'gcp-cloud-run', title: 'Google Cloud Run', axes: ['hosting'] },
   { id: 'railway', title: 'Railway', axes: ['hosting', 'db'] },
