@@ -171,6 +171,13 @@ The menu also includes hosting choices such as Cloudflare Workers/Pages, Railway
 databases such as Turso, PlanetScale and Convex; and auth, payment and email alternatives. Monitoring
 is automated for PostHog, Sentry and UptimeRobot (above). The conversation also offers **Other**: name a provider
 even if it is absent from the menu.
+
+Floo is a guided hosting and database choice (`hosting=floo`, `db=floo`): one account provides app
+hosting and managed Postgres, plus sign-in, scheduled jobs, storage, secrets/env and logs, managed
+through Floo's remote MCP server (`https://api.getfloo.com/mcp`, OAuth or a Bearer Floo API key)
+rather than a CLI. There is no automated adapter and no golive live run yet, so setup follows the
+guided workflow and verification stays with golive's outside checks. See the skill's
+`references/floo.md` for the connection and approval steps.
 Existing dependencies are retained; a hosting choice does not silently replace a Supabase app's
 database or Auth. The agent checks compatibility before proposing a path.
 
